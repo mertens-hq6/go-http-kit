@@ -1,0 +1,8 @@
+# go-http-kit (mertens-hq6) local ignores
+Thumbs.db
+.pytest_cache/
+.DS_Store
+*.swp
+.env.*.local
+bin/
+*.test
